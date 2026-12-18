@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>oppnoxis — People Playground Workshop</title>
+    <style>
+      :root {
+        --bg: #171a21;
+        --card: #1b2838;
+        --card-hover: #213245;
+        --accent: #66c0f4;
+        --discord: #5865f2;
+        --text: #e5edf3;
+        --muted: #8f98a0;
+        --border: #2a475e;
+      }
+
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: linear-gradient(180deg, #1b2838 0%, #171a21 40%);
+        color: var(--text);
+        min-height: 100vh;
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 40px 20px 60px;
+      }
+
+      /* ส่วนหัวโปรไฟล์ */
+      .hero {
+        background: rgba(0, 0, 0, 0.35);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 36px;
+      }
+
+      .profile-info h1 {
+        font-size: 2rem;
+        color: #fff;
+        margin-bottom: 6px;
+      }
+
+      .profile-info .tag {
+        display: inline-block;
+        background: #2a475e;
+        color: var(--accent);
+        font-size: 0.85rem;
+        padding: 2px 10px;
+        border-radius: 99px;
+        margin-bottom: 10px;
+      }
+
+      .profile-info p {
+        color: var(--muted);
+        max-width: 520px;
+      }
+
+      .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .btn {
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: opacity 0.2s;
+      }
+
+      .btn:hover { opacity: 0.88; }
+      .btn-steam { background: var(--accent); color: #171a21; }
+      .btn-discord { background: var(--discord); color: #fff; }
+
+      /* ส่วนหัวข้อผลงาน */
+      h2.section-title {
+        font-size: 1.4rem;
+        margin-bottom: 18px;
+        border-left: 4px solid var(--accent);
+        padding-left: 12px;
+      }
+
+      /* การ์ดผลงานหลัก */
+      .showcase-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 24px;
+        margin-bottom: 24px;
+        transition: background 0.2s;
+      }
+
+      .showcase-card:hover { background: var(--card-hover); }
+
+      .card-header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+
+      .card-header h3 {
+        font-size: 1.35rem;
+        color: var(--accent);
+      }
+
+      .rating {
+        color: #facc15;
+        font-size: 0.95rem;
+      }
+
+      .controls-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 10px;
+        margin: 16px 0;
+      }
+
+      .key-item {
+        background: rgba(0, 0, 0, 0.28);
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-size: 0.9rem;
+      }
+
+      kbd {
+        background: #2a475e;
+        color: #fff;
+        padding: 2px 7px;
+        border-radius: 4px;
+        font-family: monospace;
+        font-weight: bold;
+        margin-right: 6px;
+      }
+
+      /* การ์ดตัวอย่างสำหรับเพิ่มคันต่อไป */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+      }
+
+      .mini-card {
+        background: rgba(27, 40, 56, 0.65);
+        border: 1px dashed var(--border);
+        border-radius: 12px;
+        padding: 20px;
+        color: var(--muted);
+      }
+
+      .mini-card h4 {
+        color: var(--text);
+        margin-bottom: 6px;
+      }
+
+      footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 48px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- โปรไฟล์ -->
+      <header class="hero">
+        <div class="profile-info">
+          <span class="tag">People Playground Creator • Thailand</span>
+          <h1>oppnoxis</h1>
+          <p>
+            รวมผลงานรถถังและสิ่งประดิษฐ์ในเกม People Playground (PPG)
+            กดเข้าไปโหลดมาเล่นหรือเข้ามาคุยกันใน Discord ได้เลยครับ
+          </p>
+        </div>
+        <div class="btn-group">
+          <a
+            class="btn btn-steam"
+            href="https://steamcommunity.com/profiles/76561199177177870/myworkshopfiles/"
+            target="_blank"
+            rel="noopener"
+            >ดู Workshop ทั้งหมด</a
+          >
+          <a
+            class="btn btn-discord"
+            href="https://discord.gg/kgg4j5GwrZ"
+            target="_blank"
+            rel="noopener"
+            >เข้า Discord Server</a
+          >
+        </div>
+      </header>
+
+      <!-- ผลงานเด่น -->
+      <h2 class="section-title">ผลงานเด่น (Featured Workshop)</h2>
+
+      <article class="showcase-card">
+        <div class="card-header">
+          <h3>OP Tiger H1</h3>
+          <span class="rating">★★★★☆ (118 ratings)</span>
+        </div>
+        <p style="color: var(--muted); margin-bottom: 10px">
+          รถถัง Tiger H1 พร้อมระบบแรงดีดปืนใหญ่ 88mm แบบสมจริง และลูกเรือ 3 คน
+        </p>
+
+        <div class="controls-grid">
+          <div class="key-item"><kbd>Y</kbd> ยิงปืนใหญ่ 88mm</div>
+          <div class="key-item"><kbd>L</kbd> ยิงปืนกล</div>
+          <div class="key-item"><kbd>N</kbd> สตาร์ท / เปิดเครื่องยนต์</div>
+          <div class="key-item"><kbd>M</kbd> เกียร์ถอยหลัง</div>
+          <div class="key-item"><kbd>;</kbd> ยกกระบอกปืนขึ้น</div>
+          <div class="key-item"><kbd>'</kbd> กดกระบอกปืนลง</div>
+        </div>
+      </article>
+
+      <!-- ช่องสำหรับเพิ่มคันอื่นๆ -->
+      <h2 class="section-title" style="margin-top: 32px">ผลงานอื่นๆ</h2>
+      <div class="grid">
+        <div class="mini-card">
+          <h4>ใส่ชื่อรถถังคันที่ 2</h4>
+          <p>คัดลอกการ์ดด้านบนมาวางต่อตรงนี้เพื่อเพิ่มรายละเอียดและปุ่มควบคุมได้เลย</p>
+        </div>
+        <div class="mini-card">
+          <h4>ใส่ชื่อรถถังคันที่ 3</h4>
+          <p>หรือกดปุ่ม "ดู Workshop ทั้งหมด" ด้านบนเพื่อไปหน้า Steam โดยตรง</p>
+        </div>
+      </div>
+
+      <footer>
+        <p>สร้างโดย oppnoxis • โฮสต์ฟรีด้วย GitHub Pages</p>
+      </footer>
+    </div>
+  </body>
+</html>
